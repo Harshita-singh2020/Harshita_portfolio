@@ -1,31 +1,53 @@
-# Harshita Singh — Personal Portfolio
+# Personal Portfolio Website
 
-Responsive dark-theme portfolio built with HTML, CSS and vanilla JavaScript.
+Welcome to my personal portfolio! 👋
 
-## Run locally
-1. Extract this folder and open it in VS Code.
-2. Open `index.html` in a browser, or use the VS Code Live Server extension.
+I am **Harshita Singh**, a B.Tech Computer Science student specializing in Artificial Intelligence. This portfolio showcases my technical skills, academic achievements, projects, and journey as an aspiring software and AI/ML professional.
 
-## Personalize before publishing
-In `index.html`, replace:
-- `YOUR_EMAIL@example.com` with your professional email.
-- The LinkedIn and GitHub homepage URLs with your profile URLs.
-- Each `Add project repository` link with the correct project repository URL.
-- Add your resume PDF as `resume.pdf` and create a link to it if you want a resume download button.
+## 🌐 Live Portfolio
 
-Review all skills, project descriptions, internships and achievements. Keep only details that accurately reflect your work.
+[Visit My Portfolio](YOUR_GITHUB_PAGES_LINK)
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `YOUR-USERNAME.github.io` (use your actual GitHub username).
-2. Upload `index.html`, `style.css`, `script.js` and `README.md` to the repository root.
-3. Open repository **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Choose branch **main** and folder **/(root)**, then click **Save**.
-6. After deployment completes, visit `https://YOUR-USERNAME.github.io/`.
+## 👩‍💻 About Me
 
-For a repository with a different name, the URL is usually `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
+- B.Tech in Computer Science and Engineering (Artificial Intelligence)
+- Interested in Artificial Intelligence, Machine Learning, and Software Development
+- Passionate about building practical projects and learning new technologies
+- Currently strengthening my programming and problem-solving skills
 
-## Files
-- `index.html` — page content
-- `style.css` — theme and responsive layout
-- `script.js` — mobile menu, rotating role text and reveal animations
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## ✨ Portfolio Sections
+
+- **Home:** Introduction and profile overview
+- **About Me:** Academic and professional background
+- **Skills:** Technical skills and technologies
+- **Projects:** My development and machine learning projects
+- **Achievements:** Academic and extracurricular achievements
+- **Contact:** Ways to connect with me
+
+## 🚀 Run Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_LINK
+   ```
+
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+## 📬 Connect With Me
+
+- **GitHub:** https://github.com/Harshita-singh2020
+- **LinkedIn:** in/harshita-singh-5818282a6
+- **Portfolio:** https://harshita-singh2020.github.io/Harshita_portfolio/
+- **Email:** hs8123956@gmail.com
+
+---
+
+⭐ Thank you for visiting my portfolio! Feel free to explore my projects and connect with me.
